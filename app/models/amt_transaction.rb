@@ -1,0 +1,2 @@
+class AmtTransaction < ApplicationRecord
+end
